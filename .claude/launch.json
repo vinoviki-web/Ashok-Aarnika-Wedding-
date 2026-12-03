@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "wedding-invitation",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "vikram-nila-wedding-showcase/site", "run", "dev"],
+      "port": 3000
+    }
+  ]
+}
